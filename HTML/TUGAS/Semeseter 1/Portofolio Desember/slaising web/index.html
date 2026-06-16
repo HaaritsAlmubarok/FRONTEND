@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      const btn = document.getElementById('nav-toggle')
+      const menu = document.getElementById('mobile-menu')
+
+      btn.addEventListener('click', () => {
+        menu.classList.toggle('hidden')
+      })
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <title>Home</title>
+  </head>
+  <body>
+    <div class="bg-gradient-to-r from-rose-100 to-yellow-50">
+      <nav
+        class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md transition-all duration-300 bg-transparent"
+      >
+        <div class="max-w-full mx-auto px-4 md:px-8">
+          <div class="flex items-center justify-between h-20">
+            <a class="flex items-center space-x-2" href="/"
+              ><h1 class="font-serif text-2xl md:text-3xl text-foreground">
+                Velvet Crumb
+              </h1></a
+            >
+            <div class="hidden md:flex items-center space-x-8">
+              <a
+                class="font-sans text-sm font-medium transition-colors relative group text-rose-300"
+                href="index.html"
+                >Home<span
+                  class="absolute -bottom-1 left-0 h-0.5 bg-primary transition-all duration-300 w-full"
+                ></span></a
+              ><a
+                class="font-sans text-sm font-medium transition-colors relative group text-foreground hover:text-primary"
+                href="menu.html"
+                >Menu<span
+                  class="absolute -bottom-1 left-0 h-0.5 bg-primary transition-all duration-300 w-0 group-hover:w-full"
+                ></span></a
+              ><a
+                class="font-sans text-sm font-medium transition-colors relative group text-foreground hover:text-primary"
+                href="about.html"
+                >About<span
+                  class="absolute -bottom-1 left-0 h-0.5 bg-primary transition-all duration-300 w-0 group-hover:w-full"
+                ></span></a
+              ><a
+                class="font-sans text-sm font-medium transition-colors relative group text-foreground hover:text-primary"
+                href="contact.html"
+                >Contact<span
+                  class="absolute -bottom-1 left-0 h-0.5 bg-primary transition-all duration-300 w-0 group-hover:w-full"
+                ></span
+              ></a>
+            </div>
+            <div class="flex items-center space-x-4">
+              <a href="/cart"
+                ><button
+                  class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg text-sm font-medium transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground h-10 w-10 relative"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-shopping-cart h-5 w-5"
+                  >
+                    <circle cx="8" cy="21" r="1"></circle>
+                    <circle cx="19" cy="21" r="1"></circle>
+                    <path
+                      d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"
+                    ></path>
+                  </svg>
+                  <span
+                    class="absolute -top-1 -right-1 bg-primary text-primary-foreground text-xs rounded-full h-5 w-5 flex items-center justify-center"
+                    >0</span
+                  >
+                </button></a
+              >
+              <button id="menu-toggle" class="md:hidden p-2 relative">
+                <!-- Icon Hamburger -->
+                <svg
+                  id="icon-hamburger"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-6 w-6"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <line x1="4" y1="6" x2="20" y2="6"></line>
+                  <line x1="4" y1="12" x2="20" y2="12"></line>
+                  <line x1="4" y1="18" x2="20" y2="18"></line>
+                </svg>
+
+                <!-- Icon X -->
+                <svg
+                  id="icon-close"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-6 w-6 hidden"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="fixed top-20 left-0 right-0 bg-white shadow-lg md:hidden hidden"
+      >
+        <div class="flex flex-col px-6 py-4 space-y-4">
+          <a
+            href="index.html"
+            class="text-foreground font-semibold text-rose-300 hover:text-primary"
+            >Home</a
+          >
+          <a
+            href="menu.html"
+            class="text-foreground font-semibold hover:text-primary"
+            >Menu</a
+          >
+          <a
+            href="about.html"
+            class="text-foreground font-semibold hover:text-primary"
+            >About</a
+          >
+          <a
+            href="contact.html"
+            class="text-foreground font-semibold hover:text-primary"
+            >Contact</a
+          >
+        </div>
+      </div>
+      <!-- End -->
+
+      <div
+        class="max-w-full mx-auto px-4 pt-24 pb-16 md:px-8 md:pt-32 md:pb-24 lg:pt-36"
+      >
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="space-y-6 animate-fade-in">
+            <h1
+              class="font-serif font-semibold text-4xl leading-tight text-gray-800 md:text-6xl"
+            >
+              Freshly Baked Happiness
+            </h1>
+            <p
+              class="font-sans text-gray-600 text-xl md:text-xl text-muted-foreground leading-relaxed"
+            >
+              Every slice tells a story of passion, quality ingredients, and
+              love baked into every layer.
+            </p>
+            <div class="flex flex-wrap gap-4 pt-4">
+              <a
+                href="#menu"
+                class="inline-flex items-center px-7 py-2 my-1 rounded-2xl bg-pink-200 font-bold shadow"
+                >Explore Our Menu</a
+              >
+
+              <a
+                href="#menu"
+                class="inline-flex items-center text-gray-600 px-7 py-2 my-1 rounded-2xl border-2 border-pink-200 font-semibold shadow"
+                >Custom Orders</a
+              >
+            </div>
+            <div class="flex items-center gap-6 pt-6">
+              <div class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-star h-5 w-5 text-accent fill-accent"
+                >
+                  <path
+                    d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+                  ></path>
+                </svg>
+                <span class="font-sans text-sm font-medium">4.9/5 Rating</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-heart h-5 w-5 text-primary fill-primary"
+                >
+                  <path
+                    d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"
+                  ></path>
+                </svg>
+                <span class="font-sans text-sm font-medium"
+                  >2000+ Happy Customers</span
+                >
+              </div>
+            </div>
+          </div>
+          <div class="relative animate-scale-in">
+            <div
+              class="absolute -inset-4 bg-gradient-soft opacity-50 blur-3xl rounded-full"
+            ></div>
+            <img
+              src="img/p.png"
+              alt="Beautiful pink frosted layered cake with fresh berries"
+              class="relative rounded-3xl shadow-hover w-full"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-full mx-auto py-16 md:py-24 bg-rose-50">
+      <h1 class="font-serif text-center text-3xl mb-3">Best Seller Cakes</h1>
+      <h2 class="text-center text-xl text-gray-600">
+        Our most loved creations, handcrafted with premium ingredients
+      </h2>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mt-9 px-4 md:px-8">
+        <!-- Card -->
+        <article class="bg-white rounded-2xl shadow border-2 border-pink-100">
+          <img
+            src="img/coklat.png"
+            alt="Chocolate Dream"
+            class="w-full object-cover rounded-t-2xl block lg:h-88"
+          />
+          <div class="p-5">
+            <span
+              class="inline-block bg-green-100 font-semibold text-xs px-4 py-1 mt-4 rounded-full"
+              >Classic</span
+            >
+            <h3 class="mt-3 googlefont">Chocolate Dream</h3>
+            <p class="text-sm text-gray-500 mt-2">
+              Rich chocolate layers with smooth ganache frosting. A chocolate
+              lover's paradise.
+            </p>
+            <div class="flex items-center justify-between mt-4">
+              <div class="text-pink-200 font-semibold">$45</div>
+              <button
+                class="px-3 py-2 bg-yellow-100 rounded-md font-bold mb-3 text-sm"
+              >
+                View Details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl shadow border-2 border-pink-100">
+          <img
+            src="img/strawberry.png"
+            alt="Strawberry Delight"
+            class="w-full object-cover rounded-t-2xl block"
+          />
+          <div class="p-5">
+            <span
+              class="inline-block bg-green-100 font-semibold text-xs px-4 py-1 mt-4 rounded-full"
+              >Fruity</span
+            >
+            <h3 class="mt-3 googlefont">Strawberry Delight</h3>
+            <p class="text-sm text-gray-500 mt-2">
+              Fresh strawberries with light whipped cream between fluffy vanilla
+              layers.
+            </p>
+            <div class="flex items-center justify-between mt-4">
+              <div class="text-pink-200 font-semibold">$42</div>
+              <button
+                class="px-3 py-2 bg-yellow-100 rounded-md font-bold mb-3 text-sm"
+              >
+                View Details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl shadow border-2 border-pink-100">
+          <img
+            src="img/vanila.png"
+            alt="Vanilla Elegance"
+            class="w-full object-cover rounded-t-2xl block"
+          />
+          <div class="p-5">
+            <span
+              class="inline-block bg-green-100 font-semibold text-xs px-4 py-1 mt-4 rounded-full"
+              >Premium</span
+            >
+            <h3 class="mt-3 googlefont">Vanilla Elegance</h3>
+            <p class="text-sm text-gray-500 mt-2">
+              Classic vanilla cake with delicate floral decoration. Perfect for
+              weddings and celebrations.
+            </p>
+            <div class="flex items-center justify-between mt-4">
+              <div class="text-pink-200 font-semibold">$55</div>
+              <button
+                class="px-3 py-2 bg-yellow-100 rounded-md font-bold mb-3 text-sm"
+              >
+                View Details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl shadow border-2 border-pink-100">
+          <img
+            src="img/red velvet.png"
+            alt="Red Velvet Classic"
+            class="w-full object-cover rounded-t-2xl block"
+          />
+          <div class="p-5">
+            <span
+              class="inline-block bg-green-100 font-semibold text-xs px-4 py-1 mt-4 rounded-full"
+              >Classic</span
+            >
+            <h3 class="mt-3 googlefont">Red Velvet Classic</h3>
+            <p class="text-sm text-gray-500 mt-2">
+              Traditional red velvet with cream cheese frosting. A timeless
+              favorite.
+            </p>
+            <div class="flex items-center justify-between mt-4">
+              <div class="text-pink-200 font-semibold">$48</div>
+              <button
+                class="px-3 py-2 bg-yellow-100 rounded-md font-bold mb-3 text-sm"
+              >
+                View Details
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="flex justify-center">
+        <button
+          class="text-sm font-semibold px-9 py-3 mt-12 mb-24 rounded-2xl border-2 border-pink-200"
+        >
+          View All Cakes
+        </button>
+      </div>
+      <div class="w-full flex justify-center bg-pink-50 px-4 md:px-8">
+        <div
+          class="w-full mt-10 mb-16 mx-auto bg-white rounded-xl shadow-[0_0_50px_-15px_rgba(255,150,200,0.3)] p-8 md:p-16 text-center border border-pink-100"
+        >
+          <!-- ICON -->
+          <div
+            class="w-14 h-14 mx-auto flex items-center justify-center bg-yellow-50 rounded-full mb-6"
+          >
+            <span class="text-2xl text-gray-700">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-clock h-8 w-8 text-accent-foreground"
+              >
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </span>
+          </div>
+
+          <!-- TITLE -->
+          <h2 class="text-2xl font-serif text-gray-800 mb-4 md:text-4xl">
+            Special Offer This Month
+          </h2>
+
+          <!-- DESCRIPTION -->
+          <p class="text-gray-600 max-w-2xl mx-auto mb-8 text-xl">
+            Order 2 cakes and get 1 free! Perfect for celebrations, parties, or
+            just treating yourself.
+          </p>
+
+          <!-- BUTTON -->
+          <button
+            class="px-8 py-3 bg-pink-200 hover:bg-pink-300 text-gray-800 font-semibold rounded-2xl shadow-md hover:shadow-lg transition-all"
+          >
+            Order Now
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-full mx-auto px-4 md:px-8 pt-24 pb-14 bg-yellow-50">
+      <h2 class="text-center text-3xl font-serif text-gray-800 mb-4">
+        What Our Customers Say
+      </h2>
+      <div class="max-w-full my-10 grid grid-cols-1 md:grid-cols-3 gap-10 px-2">
+        <!-- Card 1 -->
+        <div class="p-6 rounded-xl border-2 border-pink-100 shadow-sm bg-white">
+          <div class="flex gap-1 mb-2">
+            <span class="text-yellow-100 text-2xl">★★★★★</span>
+          </div>
+
+          <p class="text-lg italic text-gray-600 mb-2">
+            "The best cake I’ve ever tasted! The chocolate dream is absolutely
+            divine."
+          </p>
+
+          <h3 class="font-semibold text-lg text-gray-900">Sarah Johnson</h3>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="p-6 rounded-xl border-2 border-pink-100 shadow-sm bg-white">
+          <div class="flex gap-1 mb-2">
+            <span class="text-yellow-100 text-2xl">★★★★★</span>
+          </div>
+
+          <p class="text-lg italic text-gray-600 mb-2">
+            "Perfect for our wedding! Beautiful presentation and incredible
+            taste."
+          </p>
+
+          <h3 class="font-semibold text-lg text-gray-900">Michael Chen</h3>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="p-6 rounded-xl border-2 border-pink-100 shadow-sm bg-white">
+          <div class="flex gap-1 mb-2">
+            <span class="text-yellow-100 text-2xl">★★★★★</span>
+          </div>
+
+          <p class="text-lg italic text-gray-600 mb-2">
+            "I order from Velvet Crumb every month. Consistent quality and
+            always fresh!"
+          </p>
+
+          <h3 class="font-semibold text-lg text-gray-900">Emily Davis</h3>
+        </div>
+      </div>
+    </div>
+
+    <footer class="bg-[#f3f9ee] py-16">
+      <div class="max-w-full px-4 md:px-8">
+        <div class="grid gap-12 md:grid-cols-4">
+          <!-- Brand -->
+          <div class="md:col-span-1">
+            <h2 class="font-serif text-xl mb-4">Velvet Crumb</h2>
+            <p class="text-md leading-relaxed text-gray-600">
+              Handcrafted cakes made with love. Every slice tells a story of
+              passion, quality, and happiness.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+            <ul class="space-y-2 text-sm text-gray-600">
+              <li><a href="#" class="hover:text-pink-500">Home</a></li>
+              <li><a href="#" class="hover:text-pink-500">Menu</a></li>
+              <li><a href="#" class="hover:text-pink-500">About Us</a></li>
+              <li><a href="#" class="hover:text-pink-500">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div>
+            <h3 class="text-lg font-semibold mb-4">Contact</h3>
+            <ul class="space-y-3 text-sm">
+              <li class="flex items-start gap-2">
+                <span
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-map-pin h-4 w-4 text-primary mt-1 flex-shrink-0"
+                  >
+                    <path
+                      d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                    ></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <span class="text-gray-600">123 Sweet Street, Bakery Lane</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-phone h-4 w-4 text-primary flex-shrink-0"
+                  >
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                    ></path>
+                  </svg>
+                </span>
+                <span class="text-gray-600">+1 (555) 123-4567</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-mail h-4 w-4 text-primary flex-shrink-0"
+                  >
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </span>
+                <span class="text-gray-600">hello@velvetcrumb.com</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Follow Us -->
+          <div>
+            <h3 class="text-lg font-semibold mb-4">Follow Us</h3>
+            <div class="flex items-center gap-4 mb-6">
+              <button
+                class="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-sm hover:bg-pink-50"
+              >
+                <span class="text-lg">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-instagram h-5 w-5"
+                  >
+                    <rect
+                      width="20"
+                      height="20"
+                      x="2"
+                      y="2"
+                      rx="5"
+                      ry="5"
+                    ></rect>
+                    <path
+                      d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                    ></path>
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                  </svg>
+                </span>
+              </button>
+              <button
+                class="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-sm hover:bg-pink-50"
+              >
+                <span class="text-lg">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-facebook h-5 w-5"
+                  >
+                    <path
+                      d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                    ></path>
+                  </svg>
+                </span>
+              </button>
+            </div>
+
+            <div>
+              <h4 class="font-semibold mb-2 text-sm">Opening Hours</h4>
+              <p class="text-sm text-gray-600">Mon – Sat: 9AM – 7PM</p>
+              <p class="text-sm text-gray-600">Sunday: 10AM – 5PM</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom line -->
+        <div
+          class="border-t border-[#e4eedc] mt-10 pt-6 text-center text-md text-[#6b5b4d]"
+        >
+          © 2025 Velvet Crumb. All rights reserved. Made with love and butter.
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const toggleBtn = document.getElementById('menu-toggle')
+      const mobileMenu = document.getElementById('mobile-menu')
+      const hamburgerIcon = document.getElementById('icon-hamburger')
+      const closeIcon = document.getElementById('icon-close')
+
+      toggleBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden')
+        hamburgerIcon.classList.toggle('hidden')
+        closeIcon.classList.toggle('hidden')
+      })
+
+      // Tutup menu saat link diklik
+      document.querySelectorAll('#mobile-menu a').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden')
+          hamburgerIcon.classList.remove('hidden')
+          closeIcon.classList.add('hidden')
+        })
+      })
+    </script>
+  </body>
+</html>
